@@ -6,7 +6,6 @@ def measure_shots(state, shots=1000):
     
     # Normalize slightly to prevent floating-point sum errors
     probabilities = probabilities / np.sum(probabilities)
-    
     basis_states = ["00", "01", "10", "11"]
     samples = np.random.choice(basis_states, size=shots, p=probabilities)
     
